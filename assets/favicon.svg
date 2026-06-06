@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" width="88" height="88">
+  <rect width="88" height="88" rx="20" fill="#0b0c0a"/>
+  <rect x="10" y="14" width="68" height="7" rx="3.5" fill="#e3120b"/>
+  <rect x="10" y="24" width="68" height="7" rx="3.5" fill="#ffce00"/>
+  <rect x="10" y="34" width="68" height="7" rx="3.5" fill="#1a9e3e"/>
+  <text x="44" y="72" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#ffe14d">MJ</text>
+</svg>
